@@ -1,21 +1,28 @@
-# Jakub Šleis — UX/UI designér
+# Jakub Šleis — grafik a UX/UI designér, Broumov
 
-> UX/UI designér s 9+ lety praxe. Specializace: e-commerce platformy, B2B administrace, ERP systémy, design systémy, produktové konfigurátory.
+> Grafik a UX/UI designér z Broumova. Loga, tiskoviny, weby a návrhy e-shopů pro firmy z Broumovska i celé ČR.
 
 ## O mně
-Jsem UX/UI designér. Mám za sebou roky praxe s e-commerce platformami a webovými aplikacemi i prezentacemi.
+Jakub Šleis je grafik a UX/UI designér z Broumova. Většinu týdne navrhuje weby a aplikace v softwarovém studiu, vedle toho pracuje pro firmy a pořadatele akcí. Klient jedná přímo s ním. Web: https://jakubsleis.cz/
 
-## Znalosti & nástroje
-- Domény: E-commerce, B2B Administrace, ERP, Aplikace
-- Metodiky & nástroje: Figma, Design Systémy, AI Workflow (Claude), Baymard Institute, Adobe Creative Cloud
+## Služby
+- Logo a vizuální styl: Logo, barvy, písmo a jejich použití na ceduli, vizitce i hrnku.
+- Tiskoviny: Letáky, plakáty, jídelní lístky, katalogy a brožury připravené pro tisk.
+- Weby a e-shopy: Prezentační weby udělám celé. U e-shopů a aplikací navrhnu, jak mají vypadat a fungovat.
 
-## Vybrané projekty
+## Vybrané zakázky
+- Hotel Adršpach — Koncept nového loga a vizuálního stylu. Hotel chtěl logo, které bude současné a vzdušné, ale zachová si spojení s krajinou Adršpachu. Navrhl jsem koncept změny loga i vizuálního stylu a s klientem ho postupně doladil.
+- Zámeček — Menu, letáky a příspěvky. Klient už měl logomanuál. Podle něj jsem připravil tištěné menu, letáky i příspěvky, aby všechno působilo jednotně.
+- Broumovský bike — Vzhled a celý web. Jednoduchý web pro místní nadšence do cyklistiky. Navrhl jsem jeho vzhled a celý ho postavil na WordPressu.
+
+## UX/UI projekty
 - E-commerce lídr v CEE regionu (NDA) — UX/UI Designer, 9+ let. Iterativní čištění nákupního procesu, ERP pro logistiku a administrativu.
 - Dynamické softwarové studio — UX/UI Designer, současnost. Návrh webových/mobilních aplikací a produktových konfigurátorů, integrace AI do designového workflow.
 - E-commerce portfolio Z-Trade — UX/UI Designer. Škálovatelná modulární UI/UX architektura pro klonování e-shopů.
 
 ## Kontakt
-- E-mail: jakub.sleis@gmail.com
+- E-mail (hlavní kontakt): jakub.sleis@gmail.com
+- Telefon: +420 736 185 752
 - LinkedIn: https://www.linkedin.com/in/jakub-%C5%A1leis-b258b2390/
 - Sídlo: Pionýrská 363, Broumov, ČR
 - IČ: 04603630

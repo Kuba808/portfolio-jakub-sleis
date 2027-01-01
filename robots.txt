@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.jakubsleis.cz/sitemap.xml
+Sitemap: https://jakubsleis.cz/sitemap.xml
